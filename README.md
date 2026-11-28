@@ -2,13 +2,13 @@
 
 ## 1. Objectif du programme
 
-L'objectif de ce TP est de concevoir et d'implémenter un analyseur lexical (*Lexical Analyzer*) en langage Python en utilisant un automate fini non déterministe (AFN), appelé également NFA (*Non-deterministic Finite Automaton*).
+L'objectif de ce TP est de concevoir et d'implémenter un analyseur lexical (*Lexical Analyzer*) en langage Python en utilisant un automate fini non déterministe (NFA), appelé également NFA (*Non-deterministic Finite Automaton*).
 
 L'analyseur lexical constitue la première étape du processus de compilation. Son rôle est de lire un programme source et de le décomposer en unités lexicales appelées **tokens**.
 
 Le programme a pour objectifs de :
 
-- Construire un AFN capable de reconnaître différentes catégories lexicales.
+- Construire un NFA capable de reconnaître différentes catégories lexicales.
 - Utiliser les transitions epsilon (ε) pour relier plusieurs sous-automates.
 - Reconnaître les mots-clés, les identificateurs et les nombres.
 - Identifier les opérateurs arithmétiques et relationnels.
@@ -249,6 +249,6 @@ Ce TP nous a permis de comprendre et de mettre en pratique le fonctionnement d'u
 
 Nous avons réalisé un analyseur lexical en Python capable de reconnaître différentes catégories de tokens grâce aux transitions de l'automate et aux transitions epsilon (ε).
 
-L'utilisation de la fermeture epsilon, de la fonction de transition et de la méthode du plus long lexème nous a permis de simuler le comportement d'un AFN et de construire un analyseur lexical fonctionnel.
+L'utilisation de la fermeture epsilon, de la fonction de transition et de la méthode du plus long lexème nous a permis de simuler le comportement d'un NFA et de construire un analyseur lexical fonctionnel.
 
 Ce travail constitue une étape fondamentale dans la compréhension du fonctionnement d'un compilateur et prépare aux étapes suivantes : l'analyse syntaxique et l'analyse sémantique.
